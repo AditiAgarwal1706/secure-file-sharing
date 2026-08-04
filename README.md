@@ -362,4 +362,3 @@ Frontend implementation tips:
 
 ---
 
-If you want, I can also generate a **full frontend design system** (colors, tokens, layout, spacing, typography) or a **starter React UI scaffold** that matches this vision.
